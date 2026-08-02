@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ka">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>KartliEase — Vetted Local Services for Expats in Georgia</title>
+    <title>BatumiJobs.ge — ვაკანსიები ბათუმში | Jobs in Batumi</title>
     <!-- Tailwind CSS CDN -->
     <script src="https://cdn.tailwindcss.com"></script>
     <!-- FontAwesome Icons -->
@@ -12,197 +12,277 @@
 <body class="bg-slate-50 text-slate-800 font-sans antialiased">
 
     <!-- Header Navigation -->
-    <header class="bg-white border-b border-slate-200 sticky top-0 z-40">
+    <header class="bg-white border-b border-slate-200 sticky top-0 z-40 shadow-sm">
         <div class="max-w-6xl mx-auto px-4 py-4 flex justify-between items-center">
-            <a href="#" class="text-2xl font-bold text-indigo-600 flex items-center gap-2">
-                <i class="fa-solid fa-compass text-amber-500"></i> KartliEase
+            <a href="#" class="text-2xl font-black text-cyan-600 tracking-tight flex items-center gap-2">
+                <i class="fa-solid fa-umbrella-beach text-amber-500"></i> BatumiJobs<span class="text-slate-400 font-normal text-lg">.ge</span>
             </a>
             <nav class="hidden md:flex gap-6 font-medium text-slate-600 text-sm">
-                <a href="#services" class="hover:text-indigo-600 transition">Services</a>
-                <a href="#how-it-works" class="hover:text-indigo-600 transition">How It Works</a>
-                <a href="#pricing" class="hover:text-indigo-600 transition">Pricing</a>
+                <a href="#jobs" class="hover:text-cyan-600 transition">ყველა ვაკანსია (Jobs)</a>
+                <a href="#employers" class="hover:text-cyan-600 transition">დამსაქმებლებისთვის</a>
             </nav>
-            <a href="#booking" class="bg-indigo-600 text-white px-5 py-2.5 rounded-lg font-semibold hover:bg-indigo-700 transition shadow-sm text-sm">
-                Book a Service
-            </a>
+            <button onclick="openPostJobModal()" class="bg-cyan-600 text-white px-5 py-2.5 rounded-lg font-semibold hover:bg-cyan-700 transition shadow-sm text-sm flex items-center gap-2">
+                <i class="fa-solid fa-plus text-xs"></i> განცხადების დამატება
+            </button>
         </div>
     </header>
 
     <!-- Hero Section -->
-    <section class="bg-gradient-to-b from-indigo-50/50 to-white py-16 md:py-24 px-4">
+    <section class="bg-gradient-to-b from-cyan-50/70 to-white py-12 md:py-20 px-4">
         <div class="max-w-4xl mx-auto text-center">
-            <span class="inline-block bg-indigo-100 text-indigo-700 text-xs font-semibold px-3 py-1 rounded-full uppercase tracking-wider mb-4">
-                Tbilisi & Batumi Concierge
+            <span class="inline-block bg-cyan-100 text-cyan-800 text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wider mb-4">
+                🌊 #1 Job Portal in Batumi
             </span>
-            <h1 class="text-4xl md:text-6xl font-extrabold text-slate-900 tracking-tight leading-tight mb-6">
-                Living in Georgia, <span class="text-indigo-600">Made Effortless.</span>
+            <h1 class="text-3xl md:text-5xl font-extrabold text-slate-900 tracking-tight leading-tight mb-4">
+                იპოვე სამუშაო ბათუმში<br>
+                <span class="text-cyan-600">Find the Best Jobs in Batumi</span>
             </h1>
-            <p class="text-lg md:text-xl text-slate-600 mb-8 max-w-2xl mx-auto">
-                Need a handyperson who speaks English, help setting up your 1% IE tax status, or certified document translation? We connect expats with pre-vetted local experts.
+            <p class="text-base md:text-lg text-slate-600 mb-8 max-w-2xl mx-auto">
+                სასტუმროები, რესტორნები, IT, უძრავი ქონება და გაყიდვები ბათუმსა და აჭარაში.
             </p>
-            <div class="flex flex-col sm:flex-row justify-center gap-4">
-                <a href="#services" class="bg-indigo-600 text-white px-8 py-3.5 rounded-xl font-semibold hover:bg-indigo-700 transition shadow-md flex items-center justify-center gap-2">
-                    Browse Services <i class="fa-solid fa-arrow-down text-xs"></i>
-                </a>
-                <a href="https://wa.me/995593902052" target="_blank" class="bg-emerald-600 text-white px-8 py-3.5 rounded-xl font-semibold hover:bg-emerald-700 transition shadow-md flex items-center justify-center gap-2">
-                    <i class="fa-brands fa-whatsapp text-lg"></i> Direct WhatsApp
-                </a>
-            </div>
-            
-            <!-- Trust Badges -->
-            <div class="mt-12 flex flex-wrap justify-center gap-8 text-slate-500 text-sm font-medium">
-                <div class="flex items-center gap-2"><i class="fa-solid fa-shield-check text-indigo-600"></i> 100% Vetted Professionals</div>
-                <div class="flex items-center gap-2"><i class="fa-solid fa-comment-dots text-indigo-600"></i> Guaranteed English Communication</div>
-                <div class="flex items-center gap-2"><i class="fa-solid fa-credit-card text-indigo-600"></i> Transparent GEL/USD Pricing</div>
-            </div>
-        </div>
-    </section>
 
-    <!-- Services Grid -->
-    <section id="services" class="py-16 max-w-6xl mx-auto px-4">
-        <div class="text-center mb-12">
-            <h2 class="text-3xl font-bold text-slate-900">Popular Expat Services</h2>
-            <p class="text-slate-600 mt-2">Select a service to book or calculate instant estimates</p>
-        </div>
-
-        <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
-            <!-- Card 1 -->
-            <div class="bg-white p-6 rounded-2xl border border-slate-200 hover:shadow-lg transition">
-                <div class="w-12 h-12 bg-indigo-100 rounded-xl flex items-center justify-center text-indigo-600 text-xl font-bold mb-4">
-                    <i class="fa-solid fa-percent"></i>
+            <!-- Search & Filter Controls -->
+            <div class="bg-white p-3 rounded-2xl shadow-lg border border-slate-200 max-w-3xl mx-auto flex flex-col sm:flex-row gap-3">
+                <div class="flex-1 flex items-center px-3 border-b sm:border-b-0 sm:border-r border-slate-200 py-2 sm:py-0">
+                    <i class="fa-solid fa-magnifying-glass text-slate-400 mr-3"></i>
+                    <input type="text" id="searchInput" onkeyup="filterJobs()" placeholder="პოზიცია, კომპანია..." class="w-full text-sm focus:outline-none bg-transparent">
                 </div>
-                <h3 class="text-lg font-bold text-slate-900 mb-2">1% IE Tax Setup</h3>
-                <p class="text-slate-600 text-sm mb-4">Complete support for registration at Public Service Hall, bank account opening, and RS.ge portal walkthrough.</p>
-                <div class="text-xs font-semibold text-slate-400 uppercase mb-4">From 250 GEL</div>
-                <button onclick="openBooking('1% IE Tax Registration Setup', 250)" class="w-full bg-slate-100 hover:bg-indigo-600 hover:text-white text-slate-800 font-semibold py-2 rounded-lg transition text-sm">
-                    Request Booking
-                </button>
-            </div>
-
-            <!-- Card 2 -->
-            <div class="bg-white p-6 rounded-2xl border border-slate-200 hover:shadow-lg transition">
-                <div class="w-12 h-12 bg-amber-100 rounded-xl flex items-center justify-center text-amber-600 text-xl font-bold mb-4">
-                    <i class="fa-solid fa-screwdriver-wrench"></i>
-                </div>
-                <h3 class="text-lg font-bold text-slate-900 mb-2">English Handyman</h3>
-                <p class="text-slate-600 text-sm mb-4">Plumbing, electrical fixes, furniture assembly, and TV mounting with fluent English/Russian speakers.</p>
-                <div class="text-xs font-semibold text-slate-400 uppercase mb-4">From 60 GEL / hr</div>
-                <button onclick="openBooking('English-speaking Handyman', 60)" class="w-full bg-slate-100 hover:bg-indigo-600 hover:text-white text-slate-800 font-semibold py-2 rounded-lg transition text-sm">
-                    Request Booking
-                </button>
-            </div>
-
-            <!-- Card 3 -->
-            <div class="bg-white p-6 rounded-2xl border border-slate-200 hover:shadow-lg transition">
-                <div class="w-12 h-12 bg-emerald-100 rounded-xl flex items-center justify-center text-emerald-600 text-xl font-bold mb-4">
-                    <i class="fa-solid fa-file-signature"></i>
-                </div>
-                <h3 class="text-lg font-bold text-slate-900 mb-2">Notary & Translation</h3>
-                <p class="text-slate-600 text-sm mb-4">Certified English/Georgian/Russian translations with official notarization delivered to your doorstep.</p>
-                <div class="text-xs font-semibold text-slate-400 uppercase mb-4">From 40 GEL / page</div>
-                <button onclick="openBooking('Notary & Official Translation', 40)" class="w-full bg-slate-100 hover:bg-indigo-600 hover:text-white text-slate-800 font-semibold py-2 rounded-lg transition text-sm">
-                    Request Booking
-                </button>
-            </div>
-
-            <!-- Card 4 -->
-            <div class="bg-white p-6 rounded-2xl border border-slate-200 hover:shadow-lg transition">
-                <div class="w-12 h-12 bg-rose-100 rounded-xl flex items-center justify-center text-rose-600 text-xl font-bold mb-4">
-                    <i class="fa-solid fa-sparkles"></i>
-                </div>
-                <h3 class="text-lg font-bold text-slate-900 mb-2">Apartment Deep Clean</h3>
-                <p class="text-slate-600 text-sm mb-4">Thorough cleaning before move-in or after check-out, using high-quality eco-friendly cleaning supplies.</p>
-                <div class="text-xs font-semibold text-slate-400 uppercase mb-4">From 120 GEL</div>
-                <button onclick="openBooking('Apartment Cleaning', 120)" class="w-full bg-slate-100 hover:bg-indigo-600 hover:text-white text-slate-800 font-semibold py-2 rounded-lg transition text-sm">
-                    Request Booking
-                </button>
-            </div>
-        </div>
-    </section>
-
-    <!-- Interactive Booking Modal -->
-    <div id="bookingModal" class="fixed inset-0 bg-slate-900/60 backdrop-blur-sm hidden flex items-center justify-center p-4 z-50">
-        <div class="bg-white rounded-2xl max-w-md w-full p-6 shadow-2xl relative">
-            <button onclick="closeBooking()" class="absolute top-4 right-4 text-slate-400 hover:text-slate-600 text-xl font-bold">&times;</button>
-            <h3 class="text-xl font-bold text-slate-900 mb-1">Book Service</h3>
-            <p id="modalServiceName" class="text-indigo-600 font-semibold mb-4"></p>
-
-            <form id="bookingForm" onsubmit="submitToWhatsApp(event)" class="space-y-4">
-                <div>
-                    <label class="block text-xs font-medium text-slate-700 mb-1">Your Full Name</label>
-                    <input type="text" id="clientName" required placeholder="John Doe" class="w-full px-3 py-2 border border-slate-300 rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-indigo-500">
-                </div>
-                <div>
-                    <label class="block text-xs font-medium text-slate-700 mb-1">City Location</label>
-                    <select id="clientCity" class="w-full px-3 py-2 border border-slate-300 rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-indigo-500">
-                        <option value="Tbilisi">Tbilisi</option>
-                        <option value="Batumi">Batumi</option>
-                        <option value="Kutaisi">Kutaisi</option>
+                <div class="flex-1 flex items-center px-3 py-2 sm:py-0">
+                    <i class="fa-solid fa-list text-slate-400 mr-3"></i>
+                    <select id="categoryFilter" onchange="filterJobs()" class="w-full text-sm focus:outline-none bg-transparent text-slate-700">
+                        <option value="all">ყველა კატეგორია (All Categories)</option>
+                        <option value="hospitality">HoReCa / სასტუმრო & რესტორანი</option>
+                        <option value="realestate">უძრავი ქონება / Real Estate</option>
+                        <option value="it">IT / დისტანციური / Remote</option>
+                        <option value="sales">გაყიდვები / Sales & Support</option>
                     </select>
                 </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Job Listing Section -->
+    <section id="jobs" class="py-12 max-w-5xl mx-auto px-4">
+        <div class="flex justify-between items-center mb-6">
+            <h2 class="text-2xl font-bold text-slate-900">ბოლო ვაკანსიები (Latest Jobs)</h2>
+            <span class="text-xs text-slate-500 font-medium">განახლებულია დღეს</span>
+        </div>
+
+        <!-- Job Cards Container -->
+        <div id="jobsList" class="space-y-4">
+
+            <!-- Job 1 -->
+            <div class="job-card bg-white p-5 rounded-xl border border-slate-200 hover:border-cyan-500 hover:shadow-md transition flex flex-col md:flex-row justify-between md:items-center gap-4" data-category="hospitality" data-title="მიმტანი / waiter restaurant batumi">
+                <div class="flex items-start gap-4">
+                    <div class="w-12 h-12 bg-amber-100 rounded-xl flex items-center justify-center text-amber-600 font-bold text-lg flex-shrink-0">
+                        <i class="fa-solid fa-utensils"></i>
+                    </div>
+                    <div>
+                        <div class="flex items-center gap-2 mb-1">
+                            <span class="text-xs font-bold text-emerald-600 bg-emerald-50 px-2 py-0.5 rounded">Full-Time</span>
+                            <span class="text-xs text-slate-400"><i class="fa-solid fa-location-dot"></i> ძველი ბათუმი</span>
+                        </div>
+                        <h3 class="font-bold text-slate-900 text-lg">Senior Waiter / მიმტანი</h3>
+                        <p class="text-sm text-slate-600 font-medium">Boutique Hotel & Lounge • <span class="text-slate-800 font-semibold">1,200 - 1,500 GEL + Tips</span></p>
+                    </div>
+                </div>
+                <div class="flex md:flex-col items-center md:items-end justify-between border-t md:border-t-0 pt-3 md:pt-0 border-slate-100">
+                    <span class="text-xs text-slate-400">2 საათის წინ</span>
+                    <a href="https://wa.me/995593902052?text=გამარჯობა, გავეცანი Senior Waiter-ის ვაკანსიას BatumiJobs.ge-ზე" target="_blank" class="bg-cyan-50 hover:bg-cyan-600 text-cyan-700 hover:text-white px-4 py-2 rounded-lg font-semibold text-xs transition">
+                        გზავნილი / Apply
+                    </a>
+                </div>
+            </div>
+
+            <!-- Job 2 -->
+            <div class="job-card bg-white p-5 rounded-xl border border-slate-200 hover:border-cyan-500 hover:shadow-md transition flex flex-col md:flex-row justify-between md:items-center gap-4" data-category="realestate" data-title="უძრავი ქონების აგენტი real estate agent batumi sales">
+                <div class="flex items-start gap-4">
+                    <div class="w-12 h-12 bg-blue-100 rounded-xl flex items-center justify-center text-blue-600 font-bold text-lg flex-shrink-0">
+                        <i class="fa-solid fa-building"></i>
+                    </div>
+                    <div>
+                        <div class="flex items-center gap-2 mb-1">
+                            <span class="text-xs font-bold text-indigo-600 bg-indigo-50 px-2 py-0.5 rounded">Commission + Base</span>
+                            <span class="text-xs text-slate-400"><i class="fa-solid fa-location-dot"></i> ხიმშიაშვილის გამზირი</span>
+                        </div>
+                        <h3 class="font-bold text-slate-900 text-lg">Real Estate Sales Agent (English/Russian)</h3>
+                        <p class="text-sm text-slate-600 font-medium">Batumi Sea Realty • <span class="text-slate-800 font-semibold">1,000 GEL + 10% Comms</span></p>
+                    </div>
+                </div>
+                <div class="flex md:flex-col items-center md:items-end justify-between border-t md:border-t-0 pt-3 md:pt-0 border-slate-100">
+                    <span class="text-xs text-slate-400">5 საათის წინ</span>
+                    <a href="https://wa.me/995593902052?text=გამარჯობა, გავეცანი Real Estate Agent-ის ვაკანსიას BatumiJobs.ge-ზე" target="_blank" class="bg-cyan-50 hover:bg-cyan-600 text-cyan-700 hover:text-white px-4 py-2 rounded-lg font-semibold text-xs transition">
+                        გზავნილი / Apply
+                    </a>
+                </div>
+            </div>
+
+            <!-- Job 3 -->
+            <div class="job-card bg-white p-5 rounded-xl border border-slate-200 hover:border-cyan-500 hover:shadow-md transition flex flex-col md:flex-row justify-between md:items-center gap-4" data-category="it" data-title="wordpress web developer it remote batumi">
+                <div class="flex items-start gap-4">
+                    <div class="w-12 h-12 bg-purple-100 rounded-xl flex items-center justify-center text-purple-600 font-bold text-lg flex-shrink-0">
+                        <i class="fa-solid fa-code"></i>
+                    </div>
+                    <div>
+                        <div class="flex items-center gap-2 mb-1">
+                            <span class="text-xs font-bold text-purple-600 bg-purple-50 px-2 py-0.5 rounded">Remote / დისტანციური</span>
+                            <span class="text-xs text-slate-400"><i class="fa-solid fa-location-dot"></i> ბათუმი</span>
+                        </div>
+                        <h3 class="font-bold text-slate-900 text-lg">Junior Web Content Manager</h3>
+                        <p class="text-sm text-slate-600 font-medium">Black Sea Tech Hub • <span class="text-slate-800 font-semibold">1,600 GEL</span></p>
+                    </div>
+                </div>
+                <div class="flex md:flex-col items-center md:items-end justify-between border-t md:border-t-0 pt-3 md:pt-0 border-slate-100">
+                    <span class="text-xs text-slate-400">გუშინ</span>
+                    <a href="https://wa.me/995593902052?text=გამარჯობა, გავეცანი Web Manager-ის ვაკანსიას BatumiJobs.ge-ზე" target="_blank" class="bg-cyan-50 hover:bg-cyan-600 text-cyan-700 hover:text-white px-4 py-2 rounded-lg font-semibold text-xs transition">
+                        გზავნილი / Apply
+                    </a>
+                </div>
+            </div>
+
+            <!-- Job 4 -->
+            <div class="job-card bg-white p-5 rounded-xl border border-slate-200 hover:border-cyan-500 hover:shadow-md transition flex flex-col md:flex-row justify-between md:items-center gap-4" data-category="sales" data-title="receptionist hotel ადმინისტრატორი სასტუმრო">
+                <div class="flex items-start gap-4">
+                    <div class="w-12 h-12 bg-emerald-100 rounded-xl flex items-center justify-center text-emerald-600 font-bold text-lg flex-shrink-0">
+                        <i class="fa-solid fa-bell-concierge"></i>
+                    </div>
+                    <div>
+                        <div class="flex items-center gap-2 mb-1">
+                            <span class="text-xs font-bold text-emerald-600 bg-emerald-50 px-2 py-0.5 rounded">Shift Work</span>
+                            <span class="text-xs text-slate-400"><i class="fa-solid fa-location-dot"></i> გორგილაძის ქუჩა</span>
+                        </div>
+                        <h3 class="font-bold text-slate-900 text-lg">სასტუმროს ადმინისტრატორი (Receptionist)</h3>
+                        <p class="text-sm text-slate-600 font-medium">Sea Breeze Hotel • <span class="text-slate-800 font-semibold">1,100 GEL</span></p>
+                    </div>
+                </div>
+                <div class="flex md:flex-col items-center md:items-end justify-between border-t md:border-t-0 pt-3 md:pt-0 border-slate-100">
+                    <span class="text-xs text-slate-400">2 დღის წინ</span>
+                    <a href="https://wa.me/995593902052?text=გამარჯობა, გავეცანი Receptionist-ის ვაკანსიას BatumiJobs.ge-ზე" target="_blank" class="bg-cyan-50 hover:bg-cyan-600 text-cyan-700 hover:text-white px-4 py-2 rounded-lg font-semibold text-xs transition">
+                        გზავნილი / Apply
+                    </a>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Post a Job Callout for Employers -->
+    <section id="employers" class="bg-slate-900 text-white py-16 px-4 mt-12">
+        <div class="max-w-4xl mx-auto text-center">
+            <h2 class="text-3xl font-extrabold mb-4">ეძებთ თანამშრომელს ბათუმში?</h2>
+            <p class="text-slate-300 mb-8 max-w-xl mx-auto text-sm md:text-base">
+                განათავსეთ თქვენი ვაკანსია <strong>BatumiJobs.ge</strong>-ზე და იპოვეთ კვალიფიციური კადრები მარტივად.
+            </p>
+            <div class="bg-slate-800 p-6 rounded-2xl border border-slate-700 inline-block text-left max-w-md w-full">
+                <div class="text-cyan-400 font-bold text-lg mb-2">Standard Job Post</div>
+                <div class="text-3xl font-extrabold text-white mb-4">30 GEL <span class="text-xs font-normal text-slate-400">/ 30 დღე</span></div>
+                <ul class="text-xs text-slate-300 space-y-2 mb-6">
+                    <li><i class="fa-solid fa-check text-cyan-400 mr-2"></i> 30 დღიანი განთავსება საიტზე</li>
+                    <li><i class="fa-solid fa-check text-cyan-400 mr-2"></i> გაზიარება ბათუმის Telegram/FB ჯგუფებში</li>
+                    <li><i class="fa-solid fa-check text-cyan-400 mr-2"></i> პირდაპირი კავშირი განმცხადებელთან</li>
+                </ul>
+                <button onclick="openPostJobModal()" class="w-full bg-cyan-600 hover:bg-cyan-500 text-white font-bold py-3 rounded-xl transition text-sm text-center">
+                    ვაკანსიის დამატება (Post Job)
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Post Job Modal -->
+    <div id="postJobModal" class="fixed inset-0 bg-slate-900/60 backdrop-blur-sm hidden flex items-center justify-center p-4 z-50">
+        <div class="bg-white rounded-2xl max-w-md w-full p-6 shadow-2xl relative max-h-[90vh] overflow-y-auto">
+            <button onclick="closePostJobModal()" class="absolute top-4 right-4 text-slate-400 hover:text-slate-600 text-xl font-bold">&times;</button>
+            <h3 class="text-xl font-bold text-slate-900 mb-1">ვაკანსიის დამატება</h3>
+            <p class="text-xs text-slate-500 mb-4">შეავსეთ ფორმა და ჩვენ დაგიკავშირდებით განთავსებისთვის (30 GEL)</p>
+
+            <form onsubmit="submitJobPosting(event)" class="space-y-4">
                 <div>
-                    <label class="block text-xs font-medium text-slate-700 mb-1">Preferred Date</label>
-                    <input type="date" id="clientDate" required class="w-full px-3 py-2 border border-slate-300 rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-indigo-500">
+                    <label class="block text-xs font-semibold text-slate-700 mb-1">კომპანიის სახელი (Company Name)</label>
+                    <input type="text" id="companyName" required placeholder="მაგ: Hotel Batumi Palace" class="w-full px-3 py-2 border border-slate-300 rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-cyan-500">
                 </div>
                 <div>
-                    <label class="block text-xs font-medium text-slate-700 mb-1">Details or Special Requirements</label>
-                    <textarea id="clientNotes" rows="3" placeholder="Describe what you need help with..." class="w-full px-3 py-2 border border-slate-300 rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-indigo-500"></textarea>
+                    <label class="block text-xs font-semibold text-slate-700 mb-1">ვაკანსიის დასახელება (Job Title)</label>
+                    <input type="text" id="jobTitle" required placeholder="მაგ: მზარეული / Chef" class="w-full px-3 py-2 border border-slate-300 rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-cyan-500">
                 </div>
-                <button type="submit" class="w-full bg-emerald-600 hover:bg-emerald-700 text-white font-semibold py-3 rounded-xl transition flex items-center justify-center gap-2">
-                    <i class="fa-brands fa-whatsapp"></i> Confirm & Send on WhatsApp
+                <div>
+                    <label class="block text-xs font-semibold text-slate-700 mb-1">ხელფასი (Salary GEL)</label>
+                    <input type="text" id="jobSalary" required placeholder="მაგ: 1500 GEL" class="w-full px-3 py-2 border border-slate-300 rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-cyan-500">
+                </div>
+                <div>
+                    <label class="block text-xs font-semibold text-slate-700 mb-1">საკონტაქტო ტელეფონი / WhatsApp</label>
+                    <input type="tel" id="contactPhone" required placeholder="599 XXXXXX" class="w-full px-3 py-2 border border-slate-300 rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-cyan-500">
+                </div>
+                <button type="submit" class="w-full bg-cyan-600 hover:bg-cyan-700 text-white font-bold py-3 rounded-xl transition flex items-center justify-center gap-2 text-sm">
+                    <i class="fa-brands fa-whatsapp text-lg"></i> გაგზავნა WhatsApp-ზე
                 </button>
             </form>
         </div>
     </div>
 
     <!-- Footer -->
-    <footer class="bg-slate-900 text-slate-400 py-12 px-4 border-t border-slate-800">
-        <div class="max-w-6xl mx-auto flex flex-col md:flex-row justify-between items-center gap-6">
-            <div class="text-center md:text-left">
-                <div class="text-white font-bold text-lg mb-1">KartliEase Concierge</div>
-                <div class="text-xs">Connecting digital nomads & expats with vetted Georgian experts.</div>
+    <footer class="bg-slate-950 text-slate-400 py-8 px-4 text-xs border-t border-slate-800">
+        <div class="max-w-5xl mx-auto flex flex-col md:flex-row justify-between items-center gap-4">
+            <div>
+                <span class="text-white font-bold text-sm">BatumiJobs.ge</span> &copy; 2026. ყველა უფლება დაცულია.
             </div>
-            <div class="text-xs text-center md:text-right">
-                &copy; 2026 KartliEase. Operating in Tbilisi & Batumi, Georgia.
+            <div class="flex gap-4">
+                <a href="#" class="hover:text-white">კონფიდენციალურობა</a>
+                <a href="#" class="hover:text-white">კონტაქტი</a>
             </div>
         </div>
     </footer>
 
     <!-- JavaScript Logic -->
     <script>
-        let selectedService = '';
-        let estimatedPrice = 0;
+        // Real-time Search and Filter Functionality
+        function filterJobs() {
+            const searchVal = document.getElementById('searchInput').value.toLowerCase();
+            const categoryVal = document.getElementById('categoryFilter').value;
+            const jobCards = document.querySelectorAll('.job-card');
 
-        function openBooking(serviceName, price) {
-            selectedService = serviceName;
-            estimatedPrice = price;
-            document.getElementById('modalServiceName').innerText = `${serviceName} (Est: ${price} GEL)`;
-            document.getElementById('bookingModal').classList.remove('hidden');
+            jobCards.forEach(card => {
+                const title = card.getAttribute('data-title').toLowerCase();
+                const category = card.getAttribute('data-category');
+
+                const matchesSearch = title.includes(searchVal);
+                const matchesCategory = (categoryVal === 'all') || (category === categoryVal);
+
+                if (matchesSearch && matchesCategory) {
+                    card.style.display = 'flex';
+                } else {
+                    card.style.display = 'none';
+                }
+            });
         }
 
-        function closeBooking() {
-            document.getElementById('bookingModal').classList.add('hidden');
+        // Modal Functions
+        function openPostJobModal() {
+            document.getElementById('postJobModal').classList.remove('hidden');
         }
 
-        function submitToWhatsApp(e) {
+        function closePostJobModal() {
+            document.getElementById('postJobModal').classList.add('hidden');
+        }
+
+        // Submit job application request directly to owner WhatsApp
+        function submitJobPosting(e) {
             e.preventDefault();
-            const name = document.getElementById('clientName').value;
-            const city = document.getElementById('clientCity').value;
-            const date = document.getElementById('clientDate').value;
-            const notes = document.getElementById('clientNotes').value;
+            const company = document.getElementById('companyName').value;
+            const title = document.getElementById('jobTitle').value;
+            const salary = document.getElementById('jobSalary').value;
+            const phone = document.getElementById('contactPhone').value;
 
-            // Replace with your actual Georgian mobile number (with country code 995)
-            const phoneNumber = "995593902052"; 
+            // Change to your Georgian mobile number with 995 country code
+            const adminPhone = "995593902052"; 
 
-            const message = `Hello KartliEase! I'd like to book a service:%0A%0A` +
-                `*Service:* ${selectedService}%0A` +
-                `*Name:* ${name}%0A` +
-                `*City:* ${city}%0A` +
-                `*Date:* ${date}%0A` +
-                `*Notes:* ${notes}`;
+            const text = `გამარჯობა! მსურს ვაკანსიის განთავსება BatumiJobs.ge-ზე:%0A%0A` +
+                `*კომპანია:* ${company}%0A` +
+                `*პოზიცია:* ${title}%0A` +
+                `*ხელფასი:* ${salary}%0A` +
+                `*ტელეფონი:* ${phone}`;
 
-            window.open(`https://wa.me/${phoneNumber}?text=${message}`, '_blank');
-            closeBooking();
+            window.open(`https://wa.me/${adminPhone}?text=${text}`, '_blank');
+            closePostJobModal();
         }
     </script>
 </body>
